@@ -1,1 +1,2 @@
-Welcome to the vim-mode wiki!
+
+[How to set these ctrl a, ctrl c, ctrl x, ctrl s to the default operation for windows user](https://github.com/atom/vim-mode/wiki/How-to-set-these-ctrl-a,-ctrl-c,-ctrl-x,-ctrl-s-to-the-default-operation-for-windows-user)
